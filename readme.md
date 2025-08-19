@@ -2,6 +2,9 @@
 
 ### 🔹 `Dataset`
 - Original 3 months data are under `dataset` directory.
+- In this repo, the original dataset is not included in this GitHub repository due to
+company privacy restrictions.
+
 
 ### 🔹 `filter_dataset.ipynb`
 
